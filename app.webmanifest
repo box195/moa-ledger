@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "모아 가계부",
+  "short_name": "모아",
+  "description": "내 계좌와 카드의 돈 흐름을 모아 보는 가계부 · 현재 샘플 데이터 초안",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#f7f8fa",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
